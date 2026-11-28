@@ -18,8 +18,8 @@ from collections import Counter
 import editdistance
 from nltk.corpus import wordnet, stopwords
 from germanet import load_germanet
-from dataload.loader import *
-from dataload.preproc import *
+from off_load.loader import *
+from off_load.preproc import *
 
 
 # PARAMETERS
@@ -445,7 +445,7 @@ def augment_debiasing(data, config, uid):
     words_neg = []  
 
     for entry in data:
-        # using the ```dataload``` package
+        # using the ```off-load``` package
         if MAPPING_MULTICLASS[entry['label']] > 0:   # positive class
             for word in re.split(';|,|\'| |\.|-', entry['text']):
                 word = clean_str(word).lower()
@@ -654,7 +654,7 @@ if __name__ == '__main__':
             
         # load data
         print('\n %s' % (config['dataset_name']))
-        # using the ```dataload``` package
+        # using the ```off-load``` package
         data = getattr(data_loader, config['data_loader'])(files=config['input_path'], local=True)  # call data loader function by its name
         print(len(data), 'items')
 
