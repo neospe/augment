@@ -58,7 +58,7 @@ This project is from 2020 and there are a few things to be noted.
 
 ## good to know
 
-- Branch `dataload` integrates with a complete MLOps infrastructure: a data loader for various text classification data sets (`dataload`), optionally backed by GridFS (`datalake`), and feeding into an automated training and evaluation pipeline (`autofit`).
+- Branch `dataload` integrates with a complete MLOps infrastructure: a data loader for various text classification data sets ([off-load](https://github.com/neospe/off-load)), optionally backed by GridFS (`datalake`), and feeding into an automated training and evaluation pipeline (`autofit`).
 
 - Regenerate existing augmentations
   1. manual deletion of: relevant entries in _backlog.json_, corresponding txt files, and entries in _debiasing-samples-backlog.json_
